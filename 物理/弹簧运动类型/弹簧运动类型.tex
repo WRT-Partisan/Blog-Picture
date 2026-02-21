@@ -1,0 +1,84 @@
+\documentclass[tikz]{standalone}
+\usepackage{ctex}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}
+\begin{document}
+\begin{tikzpicture}[scale=0.6]
+\node at (0,27) {};
+\node at (0,-2) {};
+\filldraw[fill=white] (0,0) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,1) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,2) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,3) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,4) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,5) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,6) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,7) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,8) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,9) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,10) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,11) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,12) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,13) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,14) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,15) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,16) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,17) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,18) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,19) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,20) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,21) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,22) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,23) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,24) ellipse [x radius=2cm, y radius=1cm];
+\filldraw[fill=white] (0,25) ellipse [x radius=2cm, y radius=1cm];
+
+\draw (-2.3,25)--(-2.3,15);
+\draw (-2.3,25)--(-2,25);
+\draw (-2.3,15)--(-2,15);
+\node at (-5,24) {$a$,$v$的方向};
+\draw[->] (-5.5,23)--(-5.5,22);
+\draw[->] (-4,23)--(-4,22);
+\node at (-5.8,22.5) {$a$};
+\node at (-4.3,22.5) {$v$};
+\node at (-5,21) {加速运动};
+\node at (-5,19) {加速度逐渐减小};
+\node at (-5,18) {的加速运动};
+
+\draw (-2.3,14)--(-2.3,4);
+\draw (-2.3,14)--(-2,14);
+\draw (-2.3,4)--(-2,4);
+\node at (-5,13) {$a$,$v$的方向};
+\draw[->] (-5.5,11)--(-5.5,12);
+\draw[->] (-4,12)--(-4,11);
+\node at (-5.8,11.5) {$a$};
+\node at (-4.3,11.5) {$v$};
+\node at (-5,10) {减速运动};
+\node at (-5,8) {加速度逐渐增大};
+\node at (-5,7) {的减速运动};
+
+\draw[->] (2,25)--(6,25);
+\draw[->] (2,15)--(6,15);
+\draw[->] (2,4)--(6,4);
+\node at (4.5,21) {$F_{\text{弹}}\uparrow=k\cdot\Delta x\uparrow$};
+\node at (4.5,20) {$F_{\text{合}}\downarrow=G-F_{\text{弹}}\uparrow$};
+\fill (7.5,22) circle (2pt);
+\draw[->] (7.5,22)--(7.5,18);
+\draw[->] (7.5,22)--(7.5,24);
+\node at (7.5,24.5) {$F_{\text{弹}}$};
+\node at (7.5,17.5) {$G$};
+\node at (4,15.5) {临界状态};
+\node at (4,14.5) {$G=F_{\text{弹}}$,$a=0$};
+\node at (8,15) {$v$为最大值};
+\node at (4.5,10) {$F_{\text{弹}}\uparrow=k\cdot\Delta x\uparrow$};
+\node at (4.5,9) {$F_{\text{合}}\uparrow=F_{\text{弹}}\uparrow-G$};
+\fill (7.5,9) circle (2pt);
+\draw[->] (7.5,11)--(7.5,7);
+\draw[->] (7.5,11)--(7.5,13);
+\node at (7.5,13.5) {$F_{\text{弹}}$};
+\node at (7.5,6.5) {$G$};
+\node at (4,4.5) {$F_{\text{弹}\max}$};
+\node at (4,3.5) {$v=0$};
+\end{tikzpicture}
+\end{document}

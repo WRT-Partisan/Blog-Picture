@@ -1,0 +1,24 @@
+\documentclass[tikz]{standalone}
+\usepackage{ctex,tikz,amsmath}
+\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}
+\begin{document}
+\begin{tikzpicture}[scale=0.5]
+\draw (-2,0)--(2,0);
+\node at (-1,0.5) {$c$};
+\node at (1,0.5) {$d$};
+\node at (-1,1.5) {$a$};
+\node at (1,1.5) {$b$};
+\node at (-1,1) {$\cdot$};
+\node at (1,1) {$\cdot$};
+\draw (-1.1,1.9)--(-1.1,2.3);
+\draw (-0.9,1.9)--(-0.9,2.3);
+\draw (1.1,1.9)--(1.1,2.3);
+\draw (0.9,1.9)--(0.9,2.3);
+\node at (-1,2.7) {$A$};
+\node at (1,2.7) {$C$};
+\draw (-0.7,1.5)--(0.7,0.5);
+\draw (0.7,1.5)--(-0.7,0.5);
+\node at (0,3.7) {$Ax^2+Bx+C$};
+\node at (0,-0.7) {$ad+bc=B$};
+\end{tikzpicture}
+\end{document}

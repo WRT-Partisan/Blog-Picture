@@ -1,0 +1,52 @@
+\documentclass[tikz]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usetikzlibrary{positioning, graphs, shapes.geometric}
+\usetikzlibrary{decorations.pathreplacing,calligraphy}
+\usetikzlibrary{intersections, through}
+\usetikzlibrary{angles}
+\begin{document}
+\begin{tikzpicture}
+    \coordinate (C) at (0,0);
+    \coordinate (A) at (0,4);
+    \coordinate (B) at (3,0);
+    \draw (A)--(B)--(C)--(A);
+    \node at (1.5,-0.2) {$3$};
+    \node at (-0.2,2) {$4$};
+    \node at (1.7,2) {$5$};
+    \node at (2.4,0.2) {$53^{\circ}$};
+    \node at (0.3,3.2) {$37^{\circ}$};
+    \draw pic [draw,angle radius=.4cm] {angle=A--B--C};
+    \draw pic [draw,angle radius=.5cm] {angle=C--A--B};
+    \draw pic [draw,angle radius=.4cm] {right angle=B--C--A};
+
+    \coordinate (C) at (5,0);
+    \coordinate (A) at (5,4);
+    \coordinate (B) at (9,0);
+    \draw (A)--(B)--(C)--(A);
+    \node at (7,-0.2) {$1$};
+    \node at (4.8,2) {$1$};
+    \node at (7.2,2.2) {$\sqrt{2}$};
+    \node at (8.4,0.2) {$45^{\circ}$};
+    \node at (5.3,3.3) {$45^{\circ}$};
+    \draw pic [draw,angle radius=.4cm] {angle=A--B--C};
+    \draw pic [draw,angle radius=.5cm] {angle=C--A--B};
+    \draw pic [draw,angle radius=.4cm] {right angle=B--C--A};
+
+    \coordinate (C) at (11,0);
+    \coordinate (A) at (11,4);
+    \coordinate (B) at (17.928,0);
+    \draw (A)--(B)--(C)--(A);
+    \node at (14.464,-0.2) {$\sqrt{3}$};
+    \node at (10.8,2) {$1$};
+    \node at (14.5,2.2) {$2$};
+    \node at (17.1,0.2) {$30^{\circ}$};
+    \node at (11.3,3.3) {$60^{\circ}$};
+    \draw pic [draw,angle radius=.4cm] {angle=A--B--C};
+    \draw pic [draw,angle radius=.5cm] {angle=C--A--B};
+    \draw pic [draw,angle radius=.4cm] {right angle=B--C--A};
+
+    \node at (-1,5) {};
+    \node at (19,-2) {};
+\end{tikzpicture}
+\end{document}

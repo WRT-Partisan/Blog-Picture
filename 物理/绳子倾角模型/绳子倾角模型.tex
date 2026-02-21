@@ -1,0 +1,24 @@
+\documentclass[tikz]{standalone}
+\usepackage{ctex,tikz,amsmath}
+\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}
+\begin{document}
+\begin{tikzpicture}
+\draw (-2,-1) rectangle (2,1);
+\draw[dashed] (0,1)--(0,-0.5);
+\draw[->,red] (0.5,1.2)--(1.5,1.2);
+\node[red] at (1.7,1.2) {$a$};
+\draw (0,1)--(-0.6,0.2);
+\filldraw[fill=white] (-0.6,0.2) circle (0.1cm);
+\draw[->,thick,red] (-0.6,0.2)--(-0.6,-0.44);
+\draw[->,thick,red] (-0.6,0.2)--(-0.12,0.84);
+\node[red] at (-0.6,-0.6) {$G$};
+\node[red] at (-0.45,0.8) {$T$};
+\coordinate (C) at (0,1);
+\coordinate (A) at (0,-1);
+\coordinate (B) at (-0.6,0.2);
+\draw[red] pic [draw,angle radius=.2cm] {angle=B--C--A};
+\node[red] at (-0.1,0.6) {$\theta$};
+\node at (-2,2) {};
+\node at (2,-2) {};
+\end{tikzpicture}
+\end{document}

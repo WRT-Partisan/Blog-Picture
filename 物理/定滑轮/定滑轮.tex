@@ -1,0 +1,19 @@
+\documentclass[tikz]{standalone}
+\usepackage{ctex,tikz,amsmath}
+\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}
+\begin{document}
+\begin{tikzpicture}
+\draw (0,4)--(4,4);
+\foreach \t in {0.2,0.4,0.6,0.8,1,1.2,1.4,1.6,1.8,2,2.2,2.4,2.6,2.8,3,3.2,3.4,3.6,3.8,4}{\draw (\t,4.2)--(\t-0.2,4);}
+\draw (2,4)--(2,2);
+\draw (2,2) circle (1cm);
+\draw (1,2)--(1,0);
+\draw (3,2)--(3,0);
+\draw (1.5,0) rectangle (0.5,-1);
+\draw (2.5,0) rectangle (3.5,-1);
+\node at (1,-0.5) {$(a+b)^n=a^n+C^1_na^{n-1}b+\dots +c^r_na^{n-r}b^r+\dots +c^{n-1}_nab^{n-1}+b^n,n\in\mathbb{N_*}$};
+\node at (3,-0.5) {$B$};
+\node at (-2,-1) {};
+\node at (5,5) {};
+\end{tikzpicture}
+\end{document}

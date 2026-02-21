@@ -1,0 +1,16 @@
+\documentclass[tikz]{standalone}
+\usepackage{ctex,tikz,amsmath}
+\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}
+\begin{document}
+\begin{tikzpicture}
+\fill[Thistle,opacity=0.5] (-1,0) ellipse (3cm and 2cm);
+\fill[lime,opacity=0.5] (1,0) ellipse (3cm and 2cm);
+\draw (1,0) ellipse (3cm and 2cm);
+\draw (-1,0) ellipse (3cm and 2cm);
+\node at (-3,0) {$B$};
+\node at (3,0) {$A$};
+\node at (0,-2.5) {$A\cup B$};
+\node at (-4,-3){};
+\node at (4,3){};
+\end{tikzpicture}
+\end{document}
