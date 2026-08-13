@@ -1,0 +1,24 @@
+\documentclass[tikz]{standalone}
+\usepackage{ctex,tikz,amsmath}
+\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}
+\begin{document}
+\begin{tikzpicture}
+    \draw[thick,->] (-5,0)--(5,0);
+    \draw[thick,->] (0,-5)--(0,5);
+    \node[below] at (5,0) {$x$};
+    \node[left] at (0,5) {$y$};
+    \node[below right] at (0,0) {$O$};
+    \foreach \t in {-4,-3,-2,-1,1,2,3,4}{
+        \draw (\t,-0.05)--(\t,0.05);
+        \node[below] at (\t,0) {$\t$};
+        \draw (-0.05,\t)--(0.05,\t);
+        \node[left] at (0,\t) {$\t$};
+        \draw (\t,0)--(\t+0.97,0.97);
+        \fill (\t,0) circle (0.05cm);
+        \draw (\t+1,1) circle (0.05cm);
+    }
+    \draw (0,0)--(0.95,0.95);
+    \fill (0,0) circle (0.05cm);
+    \draw (1,1) circle (0.05cm);
+\end{tikzpicture}
+\end{document}

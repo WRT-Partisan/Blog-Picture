@@ -11,7 +11,7 @@
 		"prefix": "pict",
 		"body": [
 			"\\documentclass[tikz]{standalone}",
-            "\\usepackage{ctex,tikz,amsmath}",
+            "\\usepackage{ctex,tikz,amsmath,xcolor,amssymb}",
             "\\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}",
             "\\begin{document}",
             "\\begin{tikzpicture}",

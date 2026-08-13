@@ -1,0 +1,6 @@
+\beamer@sectionintoc {1}{幂函数}{2}{0}{1}
+\beamer@sectionintoc {2}{一次分式函数}{3}{0}{2}
+\beamer@sectionintoc {3}{对钩飘带函数}{4}{0}{3}
+\beamer@sectionintoc {4}{向下取整函数}{5}{0}{4}
+\beamer@sectionintoc {5}{狄利克雷函数}{6}{0}{5}
+\beamer@sectionintoc {6}{最大、最小值}{7}{0}{6}

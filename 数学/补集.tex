@@ -1,0 +1,13 @@
+\documentclass[tikz]{standalone}
+\usepackage{ctex,tikz,amsmath,xcolor,amssymb}
+\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}
+\begin{document}
+\begin{tikzpicture}[scale=2]
+\filldraw[fill=gray] (0,0)--(3,0)--(3,2)--(0,2)--(0,0);
+\filldraw[fill=white] (2,1) ellipse (0.4cm and 0.6cm);
+\node at (2,0.6) {$A$};
+\node at (0.3,0.2) {$\complement_UA$};
+\node at (-1,-1) {};
+\node at (4,3) {};
+\end{tikzpicture}
+\end{document}

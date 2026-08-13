@@ -1,0 +1,105 @@
+\documentclass[aspectratio=1610,graphics]{ctexbeamer}
+\usefonttheme[math]{serif}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{ctex,tikz}
+\usetikzlibrary{calc, positioning, graphs, shapes.geometric, decorations.pathreplacing,calligraphy, intersections, through, angles}
+
+\title{幂函数和几类特殊函数}
+\subtitle{——其实就是一堆函数的大杂烩}
+\author{王小鲁}
+\date{26年6月}
+\usetheme{Berkeley}
+\usecolortheme{spruce}
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\section{幂函数}
+\begin{frame}
+\frametitle{幂函数}
+
+一般地，函数 $f(x)=x^\alpha$ 称为\textbf{幂函数}。其定义域和值域都由 $\alpha$ 决定，即
+
+\begin{itemize}
+\item 不论如何，定义域都以 $(0,+\infty)$ 为子集。
+\item 当 $\alpha>0$ 时，定义域包含 $0$，否则不包含 $0$。
+\item 当 $\alpha\in\mathbb{Q}$ 时，有两种可能（这里令 $\alpha=q/p$，其中 $p,q$ 为整数且互质）
+\begin{itemize}
+\item 当 $p$ 为奇数时，函数的奇偶性与 $q$ 一致；
+\item 当 $p$ 为偶数时，函数的定义域不取负。
+\end{itemize}
+\item 当 $\alpha\notin\mathbb Q$ 时显然定义域只有 $(0,+\infty)$。
+\end{itemize}
+
+函数一定过 $(1,1)$ 点，这是显然的；且函数一定在第一象限上，这也是显然的；且函数一定不在第四象限上，这也是显然的。
+
+对于函数的比较，依赖指数函数 $y=e^x$ 的单调性即可，即当 $x=e$ 时，交出的 $y$ 越大则 $\alpha$ 越大，这也是显然的。
+
+\end{frame}
+
+\section{一次分式函数}
+\begin{frame}
+\frametitle{一次分式函数}
+
+函数 $f(x)=\frac{cx+d}{ax+b}$ 称为一次分式函数。这里 $a\neq 0,ad\neq bc$。
+
+一次分式函数的另一种表达是 $f(x)=\frac{c}{a}+\frac{d-(bc/a)}{ax+b}$，这解释了它图像的各项性质。例如，
+
+\begin{itemize}
+\item 定义域为 $\{x\in\mathbb{R}|x\neq-b/a\}$，值域为 $\{x\in\mathbb{R}|x\neq c/a\}$，对称中心为 $(-b/a,c/a)$，渐近线方程为 $x=-b/a$ 和 $y=c/a$。
+\item 在 $ad>bc$ 时图像类似 $y=x^{-1}$；在 $ad<bc$ 时图像类似 $y=-x^{-1}$。具体的递增和递减区间可以通过取一半定义域得到。
+\end{itemize}
+
+奇偶性是不存在的。
+
+这里没有图像。
+
+\end{frame}
+
+\section{对钩飘带函数}
+\begin{frame}
+\frametitle{对钩飘带函数}
+对于函数 $f(x)=ax+\frac{b}{x}$ 且 $a>0,b\neq 0$：
+\begin{itemize}
+\item 若 $b>0$ 则称对勾函数，其单调性、单调区间、及单调最值可以用基本不等式直接得到。
+\item 若 $b<0$ 则称飘带函数，由于是单增减单减（单增加单增，在两个区间上），故函数在两个区间上单增。
+\end{itemize}
+呃怎么说呢图像也是没有的。都是奇函数。
+
+当 $f(x_1)=f(x_2)$ 时，要么 $x_1=x_2$，要么 $x_1x_2=b/a$。这个结论你们可以自己证。
+\end{frame}
+
+\section{向下取整函数}
+\begin{frame}
+\frametitle{高斯函数}
+在伟大的《混凝土数学》中，这一函数被称为向下取整函数，其作用就是给定 $x$，找到距离 $x$ \textbf{最近且小于等于} $x$ 的整数。你们不难猜出什么是向上取整函数。
+
+这一函数在高中课本中被称为\textbf{高斯函数}，记为 $[x]$。我个人偏向 $\lfloor x\rfloor$，因为它更形象些。
+
+该函数的图像并不难画的，像一个阶梯。注意在阶梯的左端可以取到，而右端则不行，要到下一阶去。
+
+\end{frame}
+
+\section{狄利克雷函数}
+\begin{frame}
+\frametitle{狄利克雷函数}
+
+据说这个函数引发了第二次数学危机。该函数的定义是：
+\[D(x)=\begin{cases}
+1&x\in\mathbb Q\\0&x\notin\mathbb Q
+\end{cases}\]
+
+直观来看，函数的图像是两条具有无限个间断的直线，故没法直观画出来。该函数有一个奇异的性质，即其存在周期性，但其不存在最小正周期，因为任意小的有理数都可以作为其最小正周期。
+
+\end{frame}
+
+\section{最大、最小值}
+\begin{frame}
+    小学学过比大小的都会。
+\end{frame}
+
+
+\end{document}
